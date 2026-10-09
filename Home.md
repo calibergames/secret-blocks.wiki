@@ -1,1 +1,29 @@
-Welcome to the secret-blocks wiki!
+# Secret Blocks
+
+Secret Blocks adds blocks that take the look of the blocks around them. Use them to build hidden rooms, secret doors, traps and redstone that nobody can see.
+
+- Place a secret block against a wall, and it looks like that wall.
+- Underneath, it works like the block it stands in for: a door still opens, a chest still holds items, a repeater still repeats.
+- Tools let you change a block's look face by face, or see through every disguise.
+
+## What you need
+
+- Minecraft 1.19.2
+- Fabric Loader
+- Fabric API
+- With Sodium, you also need Indium, or the game will not start. See [Compatibility](Compatibility).
+
+## Pages
+
+- [How disguises work](How-Disguises-Work): how a secret block picks its look, and how to change it.
+- [Crafting](Crafting): every recipe, and the ids for commands.
+- [Building Blocks](Building-Blocks): the Dummy Block, Ghost Block, One Way Glass, stairs, slab and Secret Clamber.
+- [Doors and Trapdoors](Doors-and-Trapdoors): wooden and iron doors and trapdoors that look like the wall.
+- [Buttons and Levers](Buttons-and-Levers): hidden buttons, the Secret Lever and the Torch Lever.
+- [Pressure Plates](Pressure-Plates): floor blocks that act as pressure plates.
+- [Secret Redstone](Secret-Redstone): dust, wire, repeaters and comparators inside full blocks.
+- [Sensors](Sensors): the Secret Observer, Daylight Detector and Sculk Sensor.
+- [Containers](Containers): chests, dispensers, droppers and hoppers in disguise.
+- [Pistons and Gates](Pistons-and-Gates): disguised pistons, and gates that build and remove a line of disguised blocks.
+- [Tools](Tools): goggles that reveal secret blocks, the probes and the Camouflage Wand.
+- [Compatibility](Compatibility): Sodium, shader packs, servers and worlds from older versions.
