@@ -8,6 +8,10 @@ Secret Blocks has three disguised switches and one that hides in plain sight:
 
 The Secret Button, Secret Stone Button and Secret Lever are full blocks that take the look of the block you place them against. See [How disguises work](How-Disguises-Work).
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A Secret Button, Secret Lever and Secret Stone Button hidden in grass, wired to lamps](images/buttons-and-lever.jpg) | ![A Secret Button, Secret Lever and Secret Stone Button hidden in grass, wired to lamps, through the Builder's Goggles](images/buttons-and-lever-goggles.jpg) |
+
 ## Secret Button
 
 A wooden button hidden inside a full block. Press it and it sends a short pulse, then pops back out on its own.

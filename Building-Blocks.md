@@ -2,6 +2,10 @@
 
 These are the plain secret blocks: a full block, a block you can walk through, stairs, a slab, a one-way window and a block you can climb inside. Each one wears a disguise copied from the block you place it against. See [How disguises work](How-Disguises-Work).
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![Secret blocks disguised as grass](images/blocks-in-grass.jpg) | ![Secret blocks disguised as grass, through the Builder's Goggles](images/blocks-in-grass-goggles.jpg) |
+
 ## What they all share
 
 - Every side looks like the disguise.
@@ -50,6 +54,10 @@ There is no vanilla block like it. The Builder's Goggles show it only as its fad
 
 ## Secret Stairs
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![Secret Stairs in stone-brick steps](images/stairs.jpg) | ![Secret Stairs in stone-brick steps, through the Builder's Goggles](images/stairs-goggles.jpg) |
+
 Stairs that look like a full block.
 
 ### Crafting
@@ -71,6 +79,10 @@ Dummy Block + any stairs, in any slots. This makes 1 Secret Stairs.
 - The Builder's Goggles show it as oak stairs. The Camouflage Wand turns it into oak stairs, or back into the stairs it was made from with the wand.
 
 ## Secret Slab
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![Secret Slabs on a stone-brick step](images/slabs.jpg) | ![Secret Slabs on a stone-brick step, through the Builder's Goggles](images/slabs-goggles.jpg) |
 
 A slab that looks like a full block.
 
@@ -101,6 +113,14 @@ Dummy Block + any slab, in any slots. This makes 1 Secret Slab.
 - The Builder's Goggles show it as an oak slab. The Camouflage Wand turns it into an oak slab, or back into the slab it was made from with the wand.
 
 ## One Way Glass
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![One Way Glass windows seen from inside](images/one-way-glass-inside.jpg) | ![One Way Glass windows seen from inside, through the Builder's Goggles](images/one-way-glass-inside-goggles.jpg) |
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![The same wall from outside](images/one-way-glass-outside.jpg) | ![The same wall from outside, through the Builder's Goggles](images/one-way-glass-outside-goggles.jpg) |
 
 A window on one side, a wall on the other.
 

@@ -2,6 +2,10 @@
 
 Three secret blocks watch the world and send a redstone signal: the Secret Observer, the Secret Daylight Detector and the Secret Sculk Sensor. Each is a full block that wears a disguise on every face, so it blends into the wall or floor around it. See [How disguises work](How-Disguises-Work) for how a block picks its disguise.
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A Secret Observer, Daylight Detector and Sculk Sensor among secret redstone in a wall](images/redstone-in-a-wall.jpg) | ![A Secret Observer, Daylight Detector and Sculk Sensor among secret redstone in a wall, through the Builder's Goggles](images/redstone-in-a-wall-goggles.jpg) |
+
 ## Secret Observer
 
 A vanilla observer hidden in a full disguised block.

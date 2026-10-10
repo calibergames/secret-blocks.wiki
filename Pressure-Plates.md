@@ -8,6 +8,10 @@ There are four:
 - **Secret Player Pressure Plate**: pressed by players only.
 - **Secret Light Weighted Pressure Plate** and **Secret Heavy Weighted Pressure Plate**: the signal grows with the number of things on it.
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![Secret pressure plates in a grass floor, lighting lamps](images/pressure-plates.jpg) | ![Secret pressure plates in a grass floor, lighting lamps, through the Builder's Goggles](images/pressure-plates-goggles.jpg) |
+
 ## What all four share
 
 - Dig out one floor block and place the plate in the hole by clicking one of the floor blocks beside it. It copies the look of the block you click.
@@ -21,6 +25,10 @@ There are four:
 - It sounds, mines and stands up to explosions like the block it looks like, and it always drops itself when mined. Footsteps on it sound like its top. See [How disguises work](How-Disguises-Work#sounds-mining-and-explosions).
 
 ## Secret Pressure Plate
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A villager steps on a hidden Secret Pressure Plate and a Secret Door opens](images/secret-door-and-plate.gif) | ![A villager steps on a hidden Secret Pressure Plate and a Secret Door opens, through the Builder's Goggles](images/secret-door-and-plate-goggles.gif) |
 
 ### Crafting
 

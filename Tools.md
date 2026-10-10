@@ -47,6 +47,8 @@ The Rotator Probe has no recipe. You switch a Switch Probe into one (see below).
 
 ## Secret Goggles
 
+![A wall through the Secret Goggles: every secret block striped](images/redstone-in-a-wall-secret-goggles.jpg)
+
 A pair of goggles that shows you every secret block nearby.
 
 ### Crafting
@@ -78,6 +80,8 @@ Each End City chest also has a 10% chance to hold a pair.
 - In creative mode an anvil accepts any book on them, as it does for any item.
 
 ## Builder's Goggles
+
+![The Builder's Goggles' view switched on, off and on again with its key](images/builders-goggles-key.gif)
 
 Goggles for building and fixing secret builds. They show every secret block's real block, so you can see the wiring behind a hidden wall.
 
@@ -127,6 +131,10 @@ Only you see this view. Other players see the blocks as usual.
 Under a shader pack (Iris), the faded block shows as a light glass ghost instead. The outline and the real block inside look the same. See [Compatibility](Compatibility).
 
 ## Camouflage Wand
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![The Camouflage Wand turns a chest in a wall into a Secret Chest that looks like the wall](images/camouflage-wand.gif) | ![The Camouflage Wand turns a chest in a wall into a Secret Chest that looks like the wall, through the Builder's Goggles](images/camouflage-wand-goggles.gif) |
 
 A building tool that turns a vanilla block into its secret version in place, and turns a secret block back.
 

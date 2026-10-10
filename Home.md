@@ -6,6 +6,10 @@ Secret Blocks adds blocks that take the look of the blocks around them. Use them
 - Underneath, it works like the block it stands in for: a door still opens, a chest still holds items, a repeater still repeats.
 - Tools let you change a block's look face by face, or see through every disguise.
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A villager steps on a hidden Secret Pressure Plate and a Secret Door opens in a brick wall](images/secret-door-and-plate.gif) | ![A villager steps on a hidden Secret Pressure Plate and a Secret Door opens in a brick wall, through the Builder's Goggles](images/secret-door-and-plate-goggles.gif) |
+
 ## What you need
 
 - Minecraft 1.19.2

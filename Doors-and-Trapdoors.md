@@ -2,6 +2,10 @@
 
 Four secret blocks work like vanilla doors and trapdoors, but wear a disguise: the Secret Door, the Secret Iron Door, the Secret Trapdoor and the Secret Iron Trapdoor.
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A Secret Door and a Secret Iron Door in a brick wall, Secret Trapdoors in a path](images/doors-and-trapdoors.jpg) | ![A Secret Door and a Secret Iron Door in a brick wall, Secret Trapdoors in a path, through the Builder's Goggles](images/doors-and-trapdoors-goggles.jpg) |
+
 ## How they look
 
 - Each one is the same thin panel as a vanilla door or trapdoor.
@@ -16,6 +20,10 @@ Four secret blocks work like vanilla doors and trapdoors, but wear a disguise: t
 - The [Switch Probe](Tools) changes one side of one block at a time, so on a door it changes only the half you use it on.
 
 ## Secret Door
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A Secret Door, open, and a Secret Iron Door, shut, in stone-brick pillars](images/doors.jpg) | ![A Secret Door, open, and a Secret Iron Door, shut, in stone-brick pillars, through the Builder's Goggles](images/doors-goggles.jpg) |
 
 ### Crafting
 
@@ -58,6 +66,10 @@ Dummy Block + iron door, in any slots. This makes 1 Secret Iron Door.
 The Builder's Goggles show it as an iron door, and the Camouflage Wand turns it into one and back.
 
 ## Secret Trapdoor
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A Secret Trapdoor and a Secret Iron Trapdoor, open, in a grass floor](images/trapdoors.jpg) | ![A Secret Trapdoor and a Secret Iron Trapdoor, open, in a grass floor, through the Builder's Goggles](images/trapdoors-goggles.jpg) |
 
 ### Crafting
 

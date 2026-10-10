@@ -15,6 +15,10 @@ working redstone.
 
 ## What they have in common
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![Secret redstone in a stone-brick wall lighting a lamp](images/redstone-in-a-wall.jpg) | ![Secret redstone in a stone-brick wall lighting a lamp, through the Builder's Goggles](images/redstone-in-a-wall-goggles.jpg) |
+
 - Each is a full, solid block. You can walk on it and build against it.
 - No redstone shows: no dust lines, torches or arrows. Every face shows the disguise.
 - To see what is inside, wear the [Builder's Goggles](Tools). They show the wire, the repeater's arrow and delay, and the comparator's mode. The debug screen (F3) shows the delay, facing and mode too.
@@ -26,6 +30,10 @@ working redstone.
 - Vanilla redstone dust becomes Secret Redstone Dust with the wand. A Secret Redstone Wire turned vanilla becomes ordinary redstone dust, which joins its neighbors.
 
 ## Secret Redstone Dust
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![Secret Redstone Dust along the foot of a wall, from a Secret Lever to a lamp](images/redstone-and-lever.jpg) | ![Secret Redstone Dust along the foot of a wall, from a Secret Lever to a lamp, through the Builder's Goggles](images/redstone-and-lever-goggles.jpg) |
 
 Redstone dust inside a full block. In a circuit it acts like a line of
 vanilla redstone dust.

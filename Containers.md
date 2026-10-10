@@ -4,6 +4,10 @@ Five secret blocks hold items: the Secret Chest, the Secret Trapped Chest, the S
 
 Hoppers, droppers and comparators work with these five as they do with the vanilla blocks. No other secret block holds items: hoppers and droppers treat them like stone.
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![Secret containers in a stone-brick wall](images/containers.jpg) | ![Secret containers in a stone-brick wall, through the Builder's Goggles](images/containers-goggles.jpg) |
+
 ## Secret Chest
 
 A 27-slot chest hidden in a full disguised block.

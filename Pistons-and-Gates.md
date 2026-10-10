@@ -8,6 +8,10 @@ Pistons that hide in a wall, secret blocks that pistons can move, and the Secret
 
 ## Secret Piston and Secret Sticky Piston
 
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A villager walks through a hidden piston door, which closes and opens again](images/piston-door.gif) | ![A villager walks through a hidden piston door, which closes and opens again, through the Builder's Goggles](images/piston-door-goggles.gif) |
+
 A vanilla piston inside a disguised block. Built into a wall, it looks like the wall, and so does its head when it pushes out.
 
 ### Crafting
@@ -76,6 +80,10 @@ These **stop the piston**:
 Every secret block that has a vanilla version meets a piston the way that vanilla block does. The Secret Redstone Wire, which has none, breaks like vanilla dust.
 
 ## Secret Gate
+
+| As you see it | Through the Builder's Goggles |
+|---|---|
+| ![A villager crosses a Secret Gate's bridge; the bridge goes and comes back](images/secret-gate.gif) | ![A villager crosses a Secret Gate's bridge; the bridge goes and comes back, through the Builder's Goggles](images/secret-gate-goggles.gif) |
 
 A disguised block that builds a line of blocks out of itself while it is powered, and takes them away when the power stops. Use it for a hidden wall, a door that closes a passage, or a bridge that appears over a gap.
 
