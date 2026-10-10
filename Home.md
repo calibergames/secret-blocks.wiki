@@ -30,4 +30,4 @@ Secret Blocks adds blocks that take the look of the blocks around them. Use them
 - [Containers](Containers): chests, dispensers, droppers and hoppers in disguise.
 - [Pistons and Gates](Pistons-and-Gates): disguised pistons, and gates that build and remove a line of disguised blocks.
 - [Tools](Tools): goggles that reveal secret blocks, the probes and the Camouflage Wand.
-- [Compatibility](Compatibility): Sodium, shader packs, servers and worlds from older versions.
+- [Compatibility](Compatibility): Sodium, shader packs, connected textures, Carpet, servers and worlds from older versions.
