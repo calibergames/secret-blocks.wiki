@@ -87,7 +87,7 @@ A sculk sensor only drops when mined with Silk Touch, so you need Silk Touch to 
 - After a vibration it stays active for 40 game ticks (2 seconds), then rests for 1 tick before it can hear again. Vibrations while it is active are ignored.
 - Walking onto it sets it off at full strength (15). A warden does not set it off.
 - It hears a [Secret Chest](Containers) open and close, like any chest.
-- It gives off light level 1, like a vanilla sensor.
+- It gives off no light, so it cannot be found in the dark (a vanilla sensor gives light level 1).
 - Pistons cannot move it, like a vanilla sensor.
 
 ### What can give it away

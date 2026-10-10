@@ -30,6 +30,11 @@ Secret blocks draw their disguises through the Fabric Rendering API. Fabric's ow
 - Works with Continuity 2.0.x, with or without Sodium and Indium. With another version of Continuity, secret blocks still join up with each other and with real blocks around them, but real blocks may not join up toward a secret block, so it can show a border on that side.
 - Faces turned with the Rotator Probe, or showing another side of their block, do not join up.
 
+## Carpet
+
+- Secret Blocks works alongside **Carpet** (tested with Carpet 1.4.84 for 1.19.2). Pistons move secret blocks with their disguises, as they do without it.
+- Carpet's `movableBlockEntities` rule has not been tested with secret blocks.
+
 ## Multiplayer and servers
 
 - Install Secret Blocks on the server and on every player's game.
