@@ -12,10 +12,9 @@ Secret Blocks adds blocks that take the look of the blocks around them. Use them
 
 ## What you need
 
-- Minecraft 1.19.2
-- Fabric Loader
-- Fabric API
-- With Sodium, you also need Indium, or the game will not start. See [Compatibility](Compatibility).
+- **Fabric or Quilt:** Minecraft 1.20 or 1.20.1 (or 1.19.2 with Secret Blocks 2.0.0), Fabric Loader and Fabric API. With Sodium, you also need Indium, or the game will not start.
+- **NeoForge or Forge:** Minecraft 1.20.1.
+- Versions, downloads and other mods: see [Compatibility](Compatibility).
 
 ## Pages
 
