@@ -4,16 +4,43 @@
 
 | Download | Loaders | Minecraft | Also needs |
 |---|---|---|---|
-| `secret-blocks-fabric-1.21.1-2.1.1` | Fabric, Quilt | 1.21, 1.21.1 | Fabric Loader 0.16.10 or later, or Quilt Loader 0.30.1 or later; Fabric API 0.100.5 or later |
-| `secret-blocks-neoforge-1.21.1-2.1.1` | NeoForge | 1.21, 1.21.1 | NeoForge 21.0.143 or later (1.21), or NeoForge 21.1 (1.21.1) |
-| `secret-blocks-forge-1.21.1-2.1.1` | Forge | 1.21.1 | Forge 52.1.2 or later |
-| `secret-blocks-fabric-1.20.1-2.1.1` | Fabric, Quilt | 1.20, 1.20.1 | Fabric Loader 0.16.10 or later, or Quilt Loader 0.30.1 or later; Fabric API 0.83.0 or later (on Quilt, Fabric API or Quilted Fabric API) |
-| `secret-blocks-neoforge-1.20.1-2.1.1` | NeoForge, Forge | 1.20.1 | NeoForge 47.1, or Forge 47.1 or later |
-| `secret-blocks-1.19.2-2.0.1` | Fabric | 1.19.2 | Fabric Loader 0.14.21 or later; Fabric API |
+| `secret-blocks-fabric-26.3-2.2.0` | Fabric, Quilt | 26.3 | Fabric Loader 0.19.5 or later, or Quilt Loader 0.30.2 or later; Fabric API 0.160.5 or later |
+| `secret-blocks-neoforge-26.3-2.2.0` | NeoForge | 26.3 | NeoForge 26.3.0.76 or later |
+| `secret-blocks-forge-26.3-2.2.0` | Forge | 26.3 | Forge 66.1.0 or later |
+| `secret-blocks-fabric-26.2-2.2.0` | Fabric, Quilt | 26.2 | Fabric Loader 0.19.5 or later, or Quilt Loader 0.30.2 or later; Fabric API 0.152.0 or later |
+| `secret-blocks-neoforge-26.2-2.2.0` | NeoForge | 26.2 | NeoForge 26.2.0.90 or later |
+| `secret-blocks-forge-26.2-2.2.0` | Forge | 26.2 | Forge 65.1.0 or later |
+| `secret-blocks-fabric-26.1.2-2.2.0` | Fabric, Quilt | 26.1.1, 26.1.2 | Fabric Loader 0.19.5 or later, or Quilt Loader 0.30.2 or later; Fabric API 0.145.3 or later |
+| `secret-blocks-neoforge-26.1.2-2.2.0` | NeoForge | 26.1.2 | NeoForge 26.1.2.114 or later |
+| `secret-blocks-forge-26.1.2-2.2.0` | Forge | 26.1.2 | Forge 64.1.0 or later |
+| `secret-blocks-fabric-1.21.11-2.2.0` | Fabric, Quilt | 1.21.11 | Fabric Loader 0.19.5 or later, or Quilt Loader 0.30.2 or later; Fabric API 0.140.0 or later |
+| `secret-blocks-neoforge-1.21.11-2.2.0` | NeoForge | 1.21.11 | NeoForge 21.11.42 or later |
+| `secret-blocks-forge-1.21.11-2.2.0` | Forge | 1.21.11 | Forge 61.2.0 or later |
+| `secret-blocks-fabric-1.21.4-2.2.0` | Fabric, Quilt | 1.21.4 | Fabric Loader 0.19.5 or later, or Quilt Loader 0.30.2 or later; Fabric API 0.119.4 or later |
+| `secret-blocks-neoforge-1.21.4-2.2.0` | NeoForge | 1.21.4 | NeoForge 21.4.121 or later |
+| `secret-blocks-forge-1.21.4-2.2.0` | Forge | 1.21.4 | Forge 54.1.0 or later |
+| `secret-blocks-fabric-1.21.1-2.2.0` | Fabric, Quilt | 1.21, 1.21.1 | Fabric Loader 0.19.5 or later, or Quilt Loader 0.30.2 or later; Fabric API 0.100.5 or later |
+| `secret-blocks-neoforge-1.21.1-2.2.0` | NeoForge | 1.21, 1.21.1 | NeoForge 21.0.143 or later (1.21), or NeoForge 21.1 (1.21.1) |
+| `secret-blocks-forge-1.21.1-2.2.0` | Forge | 1.21.1 | Forge 52.1.2 or later |
+| `secret-blocks-fabric-1.20.1-2.2.0` | Fabric, Quilt | 1.20, 1.20.1 | Fabric Loader 0.19.5 or later, or Quilt Loader 0.30.2 or later; Fabric API 0.83.0 or later (on Quilt, Fabric API or Quilted Fabric API) |
+| `secret-blocks-neoforge-1.20.1-2.2.0` | NeoForge, Forge | 1.20.1 | NeoForge 47.1, or Forge 47.1 or later |
+| `secret-blocks-1.19.2-2.2.0` | Fabric | 1.19.2 | Fabric Loader 0.14.21 or later; Fabric API |
 
-## Sodium (Fabric and Quilt; NeoForge on 1.21.1)
+- Minecraft 26.1 and later need Java 25.
+- From 2.2.0 the Fabric download for 1.20.1 and later needs Fabric Loader 0.19.5 or later (Quilt Loader 0.30.2 or later). Earlier versions of the mod ran on older loaders.
+- Minecraft versions not in this table have no download.
 
-On **Minecraft 1.21 and 1.21.1**, Sodium 0.6 and later draw secret blocks by themselves: you need nothing extra. Tested with Sodium 0.8.13 on Fabric, Quilt and NeoForge.
+## Sodium (Fabric and Quilt; NeoForge from 1.21.1)
+
+On **Minecraft 1.21 and later**, Sodium 0.6 and later draw secret blocks by themselves: you need nothing extra. Tested with:
+
+| Minecraft | Sodium | Loaders |
+|---|---|---|
+| 26.3 | 0.9.3 (beta 5) | Fabric, NeoForge |
+| 26.1.2, 26.2 | 0.9.2 | Fabric, NeoForge |
+| 1.21.11 | 0.8.14 | Fabric, NeoForge |
+| 1.21.4 | 0.6.13 | Fabric, NeoForge |
+| 1.21.1 | 0.8.13 | Fabric, Quilt, NeoForge |
 
 On **1.20.1 and 1.19.2**, Sodium needs **Indium**:
 
@@ -47,6 +74,11 @@ Tested with:
 
 | Minecraft | Loader | Mod |
 |---|---|---|
+| 26.2, 26.3 | Fabric | Continuity 3.0.1 |
+| 26.1.2 | Fabric | Continuity 3.0.1 (beta 2) |
+| 26.1.2 | NeoForge, Forge | Fusion 1.3.16 (with a Fusion resource pack, such as Fusion Connected Glass) |
+| 1.21.11 | Fabric | Continuity 3.0.1 (beta 1) |
+| 1.21.4 | Fabric | Continuity 3.0.0 |
 | 1.21.1 | Fabric, Quilt | Continuity 3.0.0 |
 | 1.21.1 | NeoForge, Forge | Fusion 1.3.16 (with a Fusion resource pack, such as Fusion Connected Glass) |
 | 1.20.1 | Fabric, Quilt | Continuity 3.0.0 |
@@ -54,9 +86,10 @@ Tested with:
 | 1.20.1 | Forge | Continuity 3.0.0 through Sinytra Connector, except One Way Glass (below) |
 | 1.19.2 | Fabric | Continuity 2.0.x |
 
-- Not tested yet: Fusion on Forge 1.20.1 (the same download as NeoForge, so it is expected to work the same way), and connected textures on Minecraft 1.20 and 1.21.
+- Not tested yet: Fusion on Forge 1.20.1 (the same download as NeoForge, so it is expected to work the same way); Fusion on 1.21.4, 1.21.11, 26.2 and 26.3; Continuity on Quilt from 1.21.4 on; and connected textures on Minecraft 1.20, 1.21 and 26.1.1.
 
 - **One Way Glass** joins up too. From 2.0.1 (1.19.2) and 2.1.1 (1.20.1 and 1.21.1), the faces between One Way Glass blocks are hidden with or without a connected-texture mod, so a wall of them looks like one window from the glass side.
+- **With Continuity on 1.21.11,** 2.1.2 joined a secret block's face only when the block's bottom face showed the same block, so One Way Glass with glass on one side did not join up. Fixed in 2.2.0.
 - Faces turned with the Rotator Probe, or showing another side of their block, do not join up.
 - Fusion reads only Fusion resource packs. A Continuity or OptiFine pack connects nothing under Fusion, not even real glass.
 - **Continuity on Forge (through Sinytra Connector):** a secret block's face joins up only when the block's bottom face shows the same block, so One Way Glass does not join up there (the faces between One Way Glass blocks are still hidden). Fusion is the connected-texture mod to try on Forge.
@@ -80,6 +113,7 @@ Tested with:
 ## Worlds from earlier versions
 
 - Worlds made with Secret Blocks 1.2.0 or 2.0.0 load in later versions, on any loader.
-- Worlds from Minecraft 1.20.1 upgrade to 1.21.1 with their secret blocks, disguises and container contents. Back the world up first, as Minecraft asks.
+- Worlds from Minecraft 1.20.1 upgrade to 1.21.1, and worlds from 1.21.1 upgrade to 1.21.4, 1.21.11, 26.1.2, 26.2 and 26.3, with their secret blocks, disguises, container contents and locks. Back the world up first, as Minecraft asks.
+- From Minecraft 1.21.4 on, Secret Redstone follows the default redstone rules; worlds with the experimental redstone setting are not supported.
 - Secret blocks keep their disguises, and Secret Chests keep their contents.
 - In 1.2.0, hoppers and droppers could push items into plain secret blocks, where they were lost. Those items drop when you break the block.
